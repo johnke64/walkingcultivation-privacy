@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>隱私權政策 Privacy Policy — 步行修仙 Walking Cultivation</title>
+  <meta name="description" content="步行修仙 (Walking Cultivation) iOS App 隱私權政策與資料保護說明 / Privacy Policy for Walking Cultivation iOS App." />
+  <style>
+    :root {
+      --paper: #F5F0E3;
+      --paper-card: rgba(255, 255, 255, 0.62);
+      --ink: #293B3B;
+      --gold: #855C1F;
+      --gold-soft: rgba(133, 92, 31, 0.22);
+      --muted: #616B66;
+      --red: #99382E;
+      --red-soft: rgba(153, 56, 46, 0.08);
+      --shadow: 0 10px 28px rgba(41, 59, 59, 0.06);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--paper);
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(133, 92, 31, 0.06) 0%, transparent 45%),
+        radial-gradient(circle at 88% 92%, rgba(41, 59, 59, 0.05) 0%, transparent 45%);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 28px 20px 64px;
+    }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .brand-tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      letter-spacing: 0.14em;
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .lang-switcher {
+      display: inline-flex;
+      background: var(--paper-card);
+      border: 1px solid var(--gold-soft);
+      border-radius: 999px;
+      padding: 4px;
+      box-shadow: var(--shadow);
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .lang-btn[aria-pressed="true"] {
+      background: var(--ink);
+      color: #FFFFFF;
+    }
+
+    .lang-btn:hover:not([aria-pressed="true"]) {
+      color: var(--ink);
+    }
+
+    header.hero {
+      background: var(--paper-card);
+      border: 1px solid var(--gold-soft);
+      border-radius: 20px;
+      padding: 28px 26px;
+      box-shadow: var(--shadow);
+      margin-bottom: 22px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-family: "Songti TC", "PMingLiU", "Noto Serif TC", Georgia, serif;
+      font-size: clamp(1.75rem, 3.6vw, 2.35rem);
+      line-height: 1.3;
+      color: var(--ink);
+      letter-spacing: 0.03em;
+    }
+
+    .subtitle {
+      margin: 0 0 16px;
+      color: var(--gold);
+      font-weight: 600;
+      font-size: 1rem;
+    }
+
+    .meta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 18px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      padding-top: 12px;
+      border-top: 1px solid var(--gold-soft);
+    }
+
+    .meta-row strong {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    .card {
+      background: var(--paper-card);
+      border: 1px solid var(--gold-soft);
+      border-radius: 18px;
+      padding: 24px 26px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-family: "Songti TC", "PMingLiU", "Noto Serif TC", Georgia, serif;
+      font-size: 1.3rem;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border-bottom: 1px solid var(--gold-soft);
+      padding-bottom: 8px;
+    }
+
+    h3 {
+      margin: 18px 0 8px;
+      font-size: 1.04rem;
+      color: var(--gold);
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 12px;
+      padding-left: 1.35rem;
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    .glance-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+    }
+
+    .glance-item {
+      background: rgba(245, 240, 227, 0.72);
+      border: 1px solid var(--gold-soft);
+      border-radius: 12px;
+      padding: 13px 14px;
+    }
+
+    .glance-title {
+      font-weight: 700;
+      font-size: 0.94rem;
+      color: var(--ink);
+      margin-bottom: 4px;
+    }
+
+    .glance-desc {
+      font-size: 0.87rem;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    .callout {
+      background: var(--red-soft);
+      border-left: 3px solid var(--red);
+      border-radius: 8px;
+      padding: 12px 14px;
+      margin-top: 12px;
+      font-size: 0.94rem;
+    }
+
+    .callout strong {
+      color: var(--red);
+    }
+
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86em;
+      background: rgba(41, 59, 59, 0.07);
+      padding: 2px 6px;
+      border-radius: 5px;
+    }
+
+    a {
+      color: var(--gold);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      color: var(--ink);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      margin-top: 32px;
+      padding-top: 18px;
+      border-top: 1px solid var(--gold-soft);
+    }
+
+    .lang-section[hidden] {
+      display: none !important;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 18px 14px 48px;
+      }
+      header.hero, .card {
+        padding: 20px 18px;
+        border-radius: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand-tag">步行修仙 · WALKING CULTIVATION</div>
+      <div class="lang-switcher" role="group" aria-label="Language switcher">
+        <button type="button" class="lang-btn" id="btn-zh" aria-pressed="true" onclick="setLang('zh')">繁體中文</button>
+        <button type="button" class="lang-btn" id="btn-en" aria-pressed="false" onclick="setLang('en')">English</button>
+      </div>
+    </div>
+
+    <!-- ==================== 繁體中文版 ==================== -->
+    <main id="section-zh" class="lang-section" lang="zh-Hant">
+      <header class="hero">
+        <h1>《步行修仙》隱私權政策</h1>
+        <p class="subtitle">以步為修，以日為功 — 尊重隱私、本機優先的步行修行紀錄</p>
+        <div class="meta-row">
+          <span><strong>應用程式：</strong>步行修仙（Walking Cultivation）</span>
+          <span><strong>Bundle ID：</strong><code>com.johnke64.WalkingCultivation</code></span>
+          <span><strong>開發者：</strong>John Ke</span>
+          <span><strong>最後更新／生效日期：</strong>2026 年 12 月 14 日</span>
+        </div>
+      </header>
+
+      <section class="card">
+        <h2>1. 一目了然摘要</h2>
+        <p>《步行修仙》由獨立開發者 John Ke 製作與維護。我們將您的個人隱私視為最高原則：您的步行、健康與修行紀錄屬於您自己，而不是我們的資產。</p>
+        <div class="glance-grid">
+          <div class="glance-item">
+            <div class="glance-title">無需帳號・無伺服器</div>
+            <div class="glance-desc">不需註冊或登入任何帳號，開發者亦未架設任何遠端伺服器儲存您的資料。</div>
+          </div>
+          <div class="glance-item">
+            <div class="glance-title">無廣告・無第三方追蹤</div>
+            <div class="glance-desc">未整合任何第三方廣告、數據分析或追蹤 SDK（<code>NSPrivacyTracking = false</code>）。</div>
+          </div>
+          <div class="glance-item">
+            <div class="glance-title">資料僅存於本機</div>
+            <div class="glance-desc">修行進度、迷霧紀錄與週報預設皆以本機儲存，完全由您掌控。</div>
+          </div>
+          <div class="glance-item">
+            <div class="glance-title">iCloud 預設關閉・端對端加密</div>
+            <div class="glance-desc">僅在您主動開啟時，以 AES-256-GCM 加密備份至您個人的 Apple iCloud 容器。</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. 總覽與核心承諾</h2>
+        <p>本隱私權政策說明《步行修仙》（以下簡稱「本 App」）在您使用 iOS 應用程式及相關小工具（Widget／即時動態）時，如何存取、處理與保護您的資料。</p>
+        <ul>
+          <li><strong>不蒐集個人身分資訊：</strong>本 App 不會要求或蒐集您的姓名、電話、地址、電子郵件或其他可識別個人身分的資訊。</li>
+          <li><strong>絕不出售或分享資料：</strong>我們絕不出售、出租、交換或向任何第三方、資料仲介商或廣告商分享您的健康、位置或使用資料。</li>
+          <li><strong>本機示範模式：</strong>若您選擇「進入示範仙途」，本 App 僅使用內建固定模擬數據展示功能，不會請求健康或位置權限，亦不會存取您的真實資料。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. 存取的資料類型與使用目的</h2>
+
+        <h3>3.1 Apple 健康（HealthKit）步數資料</h3>
+        <p>當您選擇進入正式修行並授權本 App 存取 Apple 健康時：</p>
+        <ul>
+          <li><strong>僅限唯讀權限：</strong>本 App 僅請求讀取每日與每小時合併步數（<code>HKQuantityType(.stepCount)</code>），絕不會向您的 Apple 健康資料庫寫入、修改或刪除任何資料。</li>
+          <li><strong>使用用途：</strong>僅用於本機計算每日修為、判定步行試煉進度、繪製 7 日／30 日步數圖表，以及產出您專屬的每週修行日誌摘要。</li>
+          <li><strong>起算範圍：</strong>自您授權啟用當日起開始計算正式修行步數，不溯及讀取授權前之過往歷史步數。</li>
+        </ul>
+        <div class="callout">
+          <strong>Apple HealthKit 合規聲明：</strong>本 App 自 Apple 健康讀取之資料絕不會用於廣告、行銷、用戶畫像或資料探勘，亦絕不會上傳至開發者或任何第三方伺服器。
+        </div>
+
+        <h3>3.2 位置資訊（山河圖雲遊開圖，完全可選）</h3>
+        <p>位置權限僅在您於「山河圖」主動開啟「開始雲遊開圖」功能時才會請求與使用；若不使用此功能，本 App 完全不會存取您的位置。</p>
+        <ul>
+          <li><strong>前景、鎖定畫面與背景定位：</strong>在您主動點擊「開始雲遊開圖」並授予權限後，系統會透過原生 CoreLocation（含 <code>CLBackgroundActivitySession</code>）於前景、鎖定畫面及背景持續取得位置，用於點亮沿途山河迷霧、計算移動距離，並在支援機型上更新「即時動態／動態島」。您可隨時點擊停止雲遊以立即結束定位。</li>
+          <li><strong>電量說明：</strong>在背景持續使用 GPS 定位會增加裝置電量消耗。</li>
+          <li><strong>本機校驗儲存：</strong>迷霧網格與探索紀錄經過本機計算並以 SHA-256 完整性校驗儲存於裝置本機，絕不上傳至開發者或第三方伺服器。</li>
+          <li><strong>行政區解析與附近勝境地標：</strong>為建立您的「九州輿圖誌」行政區足跡與探索附近「山河勝境」，本 App 會使用 Apple 原生 <code>CLGeocoder</code>（反地理編碼）與 Apple <code>MapKit</code>（<code>MKLocalSearch</code>）向 Apple 系統服務查詢行政區名稱及附近公共地標（如公園、圖書館、博物館等）。該查詢直接由 Apple 處理並受 Apple 隱私權政策規範，不經由任何開發者伺服器。</li>
+        </ul>
+
+        <h3>3.3 動作與健身感測器（CoreMotion）</h3>
+        <p>當您開啟山河圖雲遊進行「地脈溫養」時，本 App 會透過 iOS 原生 <code>CMPedometer</code> 即時確認您處於真實步行狀態，以避免室內定位漂移或搭乘慢速交通工具時誤計。此感測資料僅於本機即時判定，不會永久留存，亦絕不上傳。</p>
+
+        <h3>3.4 照片圖庫與檔案匯入（主人公畫面客製化，完全可選）</h3>
+        <p>當您使用「主人公畫面客製化」功能時，僅在您主動透過 iOS 系統照片選擇器（<code>PhotosPicker</code>）或「檔案」選取圖片後，本 App 才會讀取該單張圖片，並於本機調整解析度後儲存為 App 私有目錄內的 <code>custom_protagonist.png</code>，絕不上傳至開發者或第三方伺服器。</p>
+
+        <h3>3.5 本機通知與即時動態</h3>
+        <ul>
+          <li><strong>溫和修行提醒：</strong>若您主動開啟每日 20:00 提醒，通知完全透過 iOS 本機排程（<code>UNUserNotificationCenter</code>）觸發。本 App 不使用遠端推播伺服器，亦不蒐集任何裝置推播權杖（Device Token）。</li>
+          <li><strong>即時動態與小工具：</strong>雲遊進度僅透過本機 App Group／WidgetKit 機制顯示於鎖定畫面與動態島，不涉及任何網路傳輸。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. 資料儲存、加密與可選的 iCloud 同步</h2>
+        <ul>
+          <li><strong>本機儲存：</strong>修行紀錄與狀態使用 Apple SwiftData 與受系統保護的 App 沙盒檔案系統儲存於您的裝置上。App 亦使用本機 <code>UserDefaults</code> 保存介面偏好設定（如每日目標步數、通知開關、地圖樣式），並在 Apple Keychain 中產生一組匿名隨機本機裝置識別碼（僅用於備份封裝識別，不會連結您的個人身分）。</li>
+          <li><strong>本機加密自動備份：</strong>系統會於本機自動輪替保留最近 7 份自動備份（另含最多 3 份還原前保護備份）。所有備份內容皆以 <strong>AES-256-GCM</strong> 加密，加密金鑰安全儲存於您裝置的 Apple Keychain 中。</li>
+          <li><strong>可選的 iCloud 同步（預設關閉）：</strong>本 App 預設不啟用任何雲端同步。僅當您於「設定 → 備份與 iCloud 同步」中主動開啟時，App 才會將經過 <strong>AES-256-GCM 加密</strong>的修行備份（及您選擇同步的山河圖與自訂立繪）與每週日誌副本，同步至您個人專屬的 Apple iCloud Drive 容器（<code>iCloud.com.johnke64.WalkingCultivation</code>）。開發者無法存取您的 iCloud 容器、加密金鑰或任何資料內容。</li>
+          <li><strong>可攜式加密備份匯出：</strong>您可隨時手動匯出以自訂密碼加密的單檔備份（<code>.wcbak</code>），該檔案的去向完全由您自行決定。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. 每週修行日誌與主動分享</h2>
+        <p>本 App 可於本機將您的修行進度彙整為 Markdown 格式的「每週修行日誌」（若已開啟 iCloud 則同步副本至您的個人 iCloud 容器）。</p>
+        <ul>
+          <li><strong>內容去識別化：</strong>週報僅包含步數統計、修為變化、境界進度與彙整摘要，<strong>不包含</strong>您的真實姓名、精確 GPS 經緯度座標或 Apple 健康原始樣本。</li>
+          <li><strong>僅於主動操作時離開裝置：</strong>週報內容僅會在您主動點擊「分享」或「複製」並貼至外部 App 或 AI 服務時，才會依您的指示傳送至該目標服務。外部 App 或 AI 服務對資料的處理，受各該服務之隱私權政策規範。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>6. 第三方服務與 SDK</h2>
+        <p>本 App <strong>未包含任何第三方 SDK</strong>（包含但不限於廣告網路、分析工具、錯誤追蹤套件或社群登入套件）。所有功能均建構於 Apple 原生系統框架（SwiftUI、SwiftData、HealthKit、CoreLocation、CoreMotion、MapKit、CryptoKit、UserNotifications、ActivityKit）之上。</p>
+      </section>
+
+      <section class="card">
+        <h2>7. 您的權利與資料刪除控制</h2>
+        <p>您對自己的資料擁有完全的控制權，可隨時執行以下操作：</p>
+        <ul>
+          <li><strong>撤回系統權限：</strong>隨時前往 iOS「設定」或「Apple 健康 → 共享 → App」中關閉本 App 對步數、位置、動作與健身或通知的授權。</li>
+          <li><strong>刪除本機週報或全部資料：</strong>前往本 App「設定」，點擊「清除本機週報檔案」或「重置全部修行資料」，即可清除本機存檔、迷霧紀錄與自訂立繪。重置不會更動 Apple 健康內的原始資料。</li>
+          <li><strong>關閉並刪除 iCloud 備份：</strong>前往本 App「設定 → 備份與 iCloud 同步」，隨時關閉同步或刪除您 iCloud 容器內的備份資料。</li>
+          <li><strong>解除安裝：</strong>從您的裝置移除《步行修仙》即會刪除所有儲存於 App 沙盒內的本機資料。</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>8. 兒童隱私保護</h2>
+        <p>本 App 不主動蒐集任何年齡層使用者（包含未滿 13 歲或當地法定年齡之兒童）的個人識別資訊，亦不存在供外部人員瀏覽的公開使用者檔案。</p>
+      </section>
+
+      <section class="card">
+        <h2>9. 非醫療免責聲明</h2>
+        <p>《步行修仙》僅供日常步行紀錄與趣味養成參考，並非醫療器材，亦不提供任何醫療建議、診斷、治療或健康評估。請依自身身體狀況量力而行，若有健康疑慮請諮詢專業醫療人員。</p>
+      </section>
+
+      <section class="card">
+        <h2>10. 隱私權政策之修訂</h2>
+        <p>若未來因功能更新或法規需求而修訂本隱私權政策，我們將在本頁面公布最新版本並更新頂部之「最後更新／生效日期」。重大變更亦會於 App 版本更新說明中告知。</p>
+      </section>
+
+      <section class="card">
+        <h2>11. 聯絡我們</h2>
+        <p>若您對本隱私權政策或資料保護有任何疑問、建議或刪除協助需求，歡迎隨時透過電子郵件與開發者聯繫：</p>
+        <ul>
+          <li><strong>開發者：</strong>John Ke</li>
+          <li><strong>聯絡信箱：</strong><a href="mailto:teamlevelup.levelift@gmail.com">teamlevelup.levelift@gmail.com</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <!-- ==================== English Version ==================== -->
+    <main id="section-en" class="lang-section" lang="en" hidden>
+      <header class="hero">
+        <h1>Privacy Policy — Walking Cultivation</h1>
+        <p class="subtitle">Cultivate with every step — A privacy-first, on-device walking journey</p>
+        <div class="meta-row">
+          <span><strong>App:</strong> Walking Cultivation (步行修仙)</span>
+          <span><strong>Bundle ID:</strong> <code>com.johnke64.WalkingCultivation</code></span>
+          <span><strong>Developer:</strong> John Ke</span>
+          <span><strong>Effective / Last Updated:</strong> December 14, 2026</span>
+        </div>
+      </header>
+
+      <section class="card">
+        <h2>1. At a Glance</h2>
+        <p>Walking Cultivation is developed and maintained by independent developer John Ke. We believe your health, movement, and cultivation progress belong solely to you.</p>
+        <div class="glance-grid">
+          <div class="glance-item">
+            <div class="glance-title">No Account &amp; No Server</div>
+            <div class="glance-desc">No sign-up or login required. We operate zero developer servers and never host your personal data.</div>
+          </div>
+          <div class="glance-item">
+            <div class="glance-title">No Ads &amp; No Tracking</div>
+            <div class="glance-desc">Zero third-party ad networks, analytics, or tracking SDKs (<code>NSPrivacyTracking = false</code>).</div>
+          </div>
+          <div class="glance-item">
+            <div class="glance-title">On-Device by Default</div>
+            <div class="glance-desc">Your cultivation progress, fog map, and weekly logs stay locally on your device.</div>
+          </div>
+          <div class="glance-item">
+            <div class="glance-title">Optional Encrypted iCloud</div>
+            <div class="glance-desc">iCloud sync is off by default; when enabled, backups use AES-256-GCM encryption in your private iCloud container.</div>
+          </div>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>2. Overview &amp; Core Commitments</h2>
+        <p>This Privacy Policy explains how Walking Cultivation ("the App") accesses, processes, and protects information when you use our iOS app, Widgets, and Live Activities.</p>
+        <ul>
+          <li><strong>No Personal Identity Collection:</strong> The App does not ask for or collect your name, phone number, physical address, email address, or other personally identifiable information.</li>
+          <li><strong>No Sale or Sharing of Data:</strong> We never sell, rent, trade, or share your health, location, or usage data with any third parties, data brokers, or advertisers.</li>
+          <li><strong>Demo Mode Isolation:</strong> If you choose Demo Mode, the App uses built-in sample data only and does not request Health or Location permissions or access your personal data.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>3. Data We Access and How It Is Used</h2>
+
+        <h3>3.1 Apple Health (HealthKit) Step Data</h3>
+        <p>When you enter Formal Mode and grant Apple Health access:</p>
+        <ul>
+          <li><strong>Read-Only Access:</strong> The App only requests read access to deduplicated daily and hourly step counts (<code>HKQuantityType(.stepCount)</code>). It never writes, modifies, or deletes any data in Apple Health.</li>
+          <li><strong>Purpose:</strong> Step counts are processed strictly on-device to calculate cultivation XP, evaluate walking trials, render 7-day/30-day charts, and generate your local weekly summary logs.</li>
+          <li><strong>Starting Point:</strong> Formal cultivation begins from the day you authorize Health access; historical steps prior to authorization are not retroactively imported.</li>
+        </ul>
+        <div class="callout">
+          <strong>Apple HealthKit Compliance Statement:</strong> Data accessed from Apple Health is never used for advertising, marketing, user profiling, or data mining, and is never transmitted to developer or third-party servers.
+        </div>
+
+        <h3>3.2 Location Data (Shanhe Fog-of-War Map — Optional)</h3>
+        <p>Location access is completely optional and is only used when you explicitly tap "Start Wandering" (開始雲遊開圖) on the Shanhe Map.</p>
+        <ul>
+          <li><strong>Foreground, Lock Screen &amp; Background Tracking:</strong> While an active wandering session is running, the App uses native CoreLocation (including <code>CLBackgroundActivitySession</code> and the system location indicator) to clear map fog, measure walking distance, and update Live Activities / Dynamic Island. You may stop the session at any time.</li>
+          <li><strong>Battery Notice:</strong> Continued use of GPS running in the background can decrease battery life.</li>
+          <li><strong>Local Storage &amp; Integrity:</strong> Fog grid cells and wandering records are stored locally on your device with SHA-256 integrity verification and are never sent to developer or third-party servers.</li>
+          <li><strong>Region &amp; Nearby Landmark Resolution:</strong> To populate your regional chronicle and discover nearby scenic landmarks, the App uses Apple's native <code>CLGeocoder</code> (reverse geocoding) and Apple <code>MapKit</code> (<code>MKLocalSearch</code>). Those lookups are handled directly by Apple's system services under Apple's Privacy Policy and never pass through any developer server.</li>
+        </ul>
+
+        <h3>3.3 Motion &amp; Fitness Sensors (CoreMotion)</h3>
+        <p>During active map wandering, the App uses Apple's <code>CMPedometer</code> on-device to verify real walking activity in real time (preventing indoor GPS drift or vehicular travel from triggering false progress). Motion sensor readings are evaluated ephemerally on-device and are neither stored nor transmitted.</p>
+
+        <h3>3.4 Photos &amp; Files Import (Protagonist Customization — Optional)</h3>
+        <p>If you choose to customize your protagonist artwork via the iOS <code>PhotosPicker</code> or the Files app, the App accesses only the single image you select, downscales it locally, and saves it inside the App's private storage (<code>custom_protagonist.png</code>). It is never uploaded anywhere.</p>
+
+        <h3>3.5 Local Notifications &amp; Live Activities</h3>
+        <ul>
+          <li><strong>Gentle Daily Reminders:</strong> Optional 20:00 daily reminders are scheduled strictly on-device via <code>UNUserNotificationCenter</code>. The App does not use remote push servers or collect device push tokens.</li>
+          <li><strong>Widgets &amp; Live Activities:</strong> Wandering progress is shared locally with the App's widget extension on your device without network transmission.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>4. Data Storage, Encryption &amp; Optional iCloud Sync</h2>
+        <ul>
+          <li><strong>Local Storage:</strong> Cultivation progress is stored locally using Apple SwiftData and protected sandbox storage. Preferences (such as daily step goals, reminder toggles, and map styles) are stored in <code>UserDefaults</code>. A random, anonymous local device identifier is stored in the Apple Keychain solely to label backup envelopes and is never linked to your identity.</li>
+          <li><strong>Encrypted Local Auto-Backups:</strong> The App automatically rotates up to 7 local backups (plus up to 3 pre-restore safety backups). All backups are encrypted with <strong>AES-256-GCM</strong> using a key protected in your device's Apple Keychain.</li>
+          <li><strong>Optional iCloud Sync (Off by Default):</strong> Cloud sync is disabled by default. Only when you explicitly enable "Backup &amp; iCloud Sync" in Settings will the App upload <strong>AES-256-GCM encrypted</strong> backups (along with optional fog map state, custom artwork, and Markdown weekly logs) to your private Apple iCloud Drive container (<code>iCloud.com.johnke64.WalkingCultivation</code>). The developer has no access to your iCloud container, encryption keys, or data.</li>
+          <li><strong>Portable Encrypted Export:</strong> You may manually export a passphrase-encrypted <code>.wcbak</code> archive; where you store or share that file is entirely under your control.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>5. Weekly Logs &amp; User-Initiated Sharing</h2>
+        <p>The App generates Markdown weekly cultivation summaries locally on your device (and copies them to your private iCloud container only if iCloud is enabled).</p>
+        <ul>
+          <li><strong>Minimized Content:</strong> Weekly logs contain aggregated step counts, XP progress, and realm milestones. They <strong>do not</strong> include your real name, exact GPS coordinates, or raw Apple Health samples.</li>
+          <li><strong>Leaves Device Only on Your Action:</strong> Weekly logs leave your device or iCloud only when you explicitly tap Share or Copy to send them to an external app or AI service. Once shared, those external services are governed by their own privacy policies.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>6. Third-Party Services &amp; SDKs</h2>
+        <p>The App <strong>contains no third-party SDKs</strong> (no third-party analytics, advertising, crash reporting, or social login libraries). All features rely exclusively on Apple's native system frameworks.</p>
+      </section>
+
+      <section class="card">
+        <h2>7. Your Rights &amp; Data Deletion</h2>
+        <p>You remain in full control of your data at all times:</p>
+        <ul>
+          <li><strong>Revoke Permissions:</strong> You can disable Health, Location, Motion &amp; Fitness, or Notification access anytime in iOS Settings or the Apple Health app.</li>
+          <li><strong>Delete In-App Data:</strong> In the App's Settings, you can clear local weekly logs or reset all local cultivation data (progress, fog map, and custom artwork) without affecting your original Apple Health data.</li>
+          <li><strong>Delete iCloud Backups:</strong> In "Backup &amp; iCloud Sync" settings, you can turn off sync and delete all backups stored in your iCloud container.</li>
+          <li><strong>Uninstall:</strong> Deleting Walking Cultivation from your device removes all local sandboxed data.</li>
+        </ul>
+      </section>
+
+      <section class="card">
+        <h2>8. Children's Privacy</h2>
+        <p>The App does not knowingly collect personal information from anyone, including children under 13 (or the applicable age of digital consent in your jurisdiction).</p>
+      </section>
+
+      <section class="card">
+        <h2>9. Non-Medical Disclaimer</h2>
+        <p>Walking Cultivation is designed solely for casual daily step tracking and gamified motivation. It is not a medical device and does not provide medical advice, diagnosis, or treatment. Please consult a healthcare professional for medical guidance.</p>
+      </section>
+
+      <section class="card">
+        <h2>10. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy if app features or legal requirements change. Updates will be posted on this page with a revised Effective / Last Updated date.</p>
+      </section>
+
+      <section class="card">
+        <h2>11. Contact Us</h2>
+        <p>If you have any questions, feedback, or privacy inquiries regarding Walking Cultivation, please contact the developer:</p>
+        <ul>
+          <li><strong>Developer:</strong> John Ke</li>
+          <li><strong>Email:</strong> <a href="mailto:teamlevelup.levelift@gmail.com">teamlevelup.levelift@gmail.com</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <noscript>
+      <style>
+        .lang-switcher { display: none !important; }
+        .lang-section[hidden] { display: block !important; margin-top: 36px; }
+      </style>
+    </noscript>
+
+    <footer>
+      <p>步行修仙 Walking Cultivation · © 2026 John Ke · <a href="mailto:teamlevelup.levelift@gmail.com">teamlevelup.levelift@gmail.com</a></p>
+    </footer>
+  </div>
+
+  <script>
+    function setLang(lang, updateUrl) {
+      var isEn = (lang === 'en');
+      var zhEl = document.getElementById('section-zh');
+      var enEl = document.getElementById('section-en');
+      var btnZh = document.getElementById('btn-zh');
+      var btnEn = document.getElementById('btn-en');
+
+      if (isEn) {
+        zhEl.setAttribute('hidden', '');
+        enEl.removeAttribute('hidden');
+        btnZh.setAttribute('aria-pressed', 'false');
+        btnEn.setAttribute('aria-pressed', 'true');
+        document.documentElement.lang = 'en';
+      } else {
+        enEl.setAttribute('hidden', '');
+        zhEl.removeAttribute('hidden');
+        btnEn.setAttribute('aria-pressed', 'false');
+        btnZh.setAttribute('aria-pressed', 'true');
+        document.documentElement.lang = 'zh-Hant';
+      }
+
+      if (updateUrl !== false && window.history && window.history.replaceState) {
+        var url = new URL(window.location.href);
+        url.searchParams.set('lang', isEn ? 'en' : 'zh');
+        window.history.replaceState(null, '', url.toString());
+      }
+    }
+
+    (function initLang() {
+      var params = new URLSearchParams(window.location.search);
+      var qLang = params.get('lang');
+      var hash = (window.location.hash || '').toLowerCase();
+      if (qLang === 'en' || hash === '#en') {
+        setLang('en', false);
+      } else if (qLang === 'zh' || hash === '#zh') {
+        setLang('zh', false);
+      } else {
+        setLang('zh', false);
+      }
+    })();
+  </script>
+</body>
+</html>
